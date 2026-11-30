@@ -32,11 +32,11 @@
     "avunu-web-addons": {
       "flake": false,
       "locked": {
-        "lastModified": 1794245017,
-        "narHash": "sha256-zcosJCC8QuVUO/t3aJv61B8qZrvgJ/NmoV2fgQRQ7zU=",
+        "lastModified": 1795183532,
+        "narHash": "sha256-l+mHn81J1MXQYPlpbiqje04ptXVG6H/q8CvpT8RuLV8=",
         "owner": "Avunu",
         "repo": "web-addons",
-        "rev": "d78c8467926ade6621040323124acf77cd84b240",
+        "rev": "57d5337ca0919893f7420fa09ef89739ca63d501",
         "type": "github"
       },
       "original": {
