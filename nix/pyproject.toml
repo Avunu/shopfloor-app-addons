@@ -142,6 +142,7 @@ constraint-dependencies = ["setuptools<81"]
     "odoo-addon-fetchmail_notify_error_to_sender" = { path = "../.odoo-nix/modules/server-tools/fetchmail_notify_error_to_sender" }
     "odoo-addon-field_vector" = { path = "../.odoo-nix/modules/server-tools/field_vector" }
     "odoo-addon-html_text" = { path = "../.odoo-nix/modules/server-tools/html_text" }
+    "odoo-addon-http_api_dispatcher" = { path = "../.odoo-nix/modules/rest-framework/http_api_dispatcher" }
     "odoo-addon-iap_alternative_provider" = { path = "../.odoo-nix/modules/server-tools/iap_alternative_provider" }
     "odoo-addon-impersonate_login" = { path = "../.odoo-nix/modules/server-auth/impersonate_login" }
     "odoo-addon-jsonifier" = { path = "../.odoo-nix/modules/server-tools/jsonifier" }
