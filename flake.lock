@@ -505,11 +505,11 @@
     "oca-server-env": {
       "flake": false,
       "locked": {
-        "lastModified": 1794311890,
-        "narHash": "sha256-WZ6mZxt4yU9VWoy/UOmViiCmcbH1TuQKUnbqh04ZRvg=",
+        "lastModified": 1795767378,
+        "narHash": "sha256-HFT5n/RqFuHnDjfRCKyWgt/8fWQzo9KwD3KrxRiwlo4=",
         "owner": "OCA",
         "repo": "server-env",
-        "rev": "dc737edd5ee4ace28321e7436a403e7bb27d6c06",
+        "rev": "0e62d14ed6b5cd541513d097eb6915f6dedcf5f0",
         "type": "github"
       },
       "original": {
