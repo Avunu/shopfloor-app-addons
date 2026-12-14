@@ -573,11 +573,11 @@
     "oca-web-api": {
       "flake": false,
       "locked": {
-        "lastModified": 1794159998,
-        "narHash": "sha256-uR0OP7XcR08vxRtr9UFV2sRH0bQ33wk99Bqu/rzYw/A=",
+        "lastModified": 1796291732,
+        "narHash": "sha256-ZbCDomsHViEsEc/Tatp6stzvPTTa8MSJN3s6u44576E=",
         "owner": "OCA",
         "repo": "web-api",
-        "rev": "50c4d892f8830161a61d1e60dd58a6c92f1e18c0",
+        "rev": "2b8736e87576fa75ca2685ae59ea4ca43aa8cc64",
         "type": "github"
       },
       "original": {
