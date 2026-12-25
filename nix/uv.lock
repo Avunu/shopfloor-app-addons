@@ -1847,7 +1847,7 @@ wheels = [
 
 [[package]]
 name = "odoo-addon-shopfloor-mobile-base-auth-oauth"
-version = "18.0.1.0.2.5"
+version = "18.0.1.0.2.6"
 source = { editable = "../shopfloor_mobile_base_auth_oauth" }
 dependencies = [
     { name = "odoo" },
