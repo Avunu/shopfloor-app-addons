@@ -514,11 +514,11 @@
     "oca-server-auth": {
       "flake": false,
       "locked": {
-        "lastModified": 1796215582,
-        "narHash": "sha256-9sxL/01JDlBZB/iFN+xpfdnaAUex2hRWyQduAD7wJAI=",
+        "lastModified": 1797374817,
+        "narHash": "sha256-pNDmCOw1JwDi5gO/S58FdTYT6UYjTN01xpXdSVTdwqY=",
         "owner": "OCA",
         "repo": "server-auth",
-        "rev": "6221b6c8264e192603a027c34d1d14076bd65017",
+        "rev": "337dcd6f4d66e329f3699f4883ad25197a3d118e",
         "type": "github"
       },
       "original": {
