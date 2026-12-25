@@ -6,7 +6,14 @@ import logging
 import secrets
 
 from psycopg2 import IntegrityError
-from werkzeug.urls import url_decode, url_encode, url_parse, url_quote_plus
+
+# werkzeug 3 dropped these; Odoo 18.0 provides them (_monkeypatches/werkzeug_urls.py).
+from werkzeug.urls import (
+    url_decode,  # odools: noqa: OLS02001
+    url_encode,  # odools: noqa: OLS02001
+    url_parse,  # odools: noqa: OLS02001
+    url_quote_plus,  # odools: noqa: OLS02001
+)
 
 from odoo import fields, models
 
