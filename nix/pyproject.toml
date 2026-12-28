@@ -291,3 +291,7 @@ profile = "github:Avunu/odoo-standards-profile/release"
 
 [tool.odoo-nix.icons]
 src-icon = "assets/icons/shopfloor-app-addons.png"
+
+[tool.odoo-nix.readme]
+title = "Avunu Shopfloor app addons"
+tagline = "Sign-in, camera scanning and brand colors for the Shopfloor mobile apps"
