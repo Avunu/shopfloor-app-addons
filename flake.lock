@@ -480,11 +480,11 @@
     "oca-connector": {
       "flake": false,
       "locked": {
-        "lastModified": 1789486516,
-        "narHash": "sha256-lpTIE1FEByoDoL8Vi6sBXlSY2lG346qsPnRV+AHAP2U=",
+        "lastModified": 1797360414,
+        "narHash": "sha256-51Tko2TigJhlTHKoB4pehPpVCJ0ff4J7RduHCN/y2Lc=",
         "owner": "OCA",
         "repo": "connector",
-        "rev": "6cc31a14c2ff7cda7a7759f7fa33e84f4c641abc",
+        "rev": "910aed730f6e1c9b75d66ebd37dd6f832c6c21e9",
         "type": "github"
       },
       "original": {
