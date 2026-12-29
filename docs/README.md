@@ -11,22 +11,45 @@ that extend [OCA/shopfloor-app](https://github.com/OCA/shopfloor-app), built and
 maintained by [Avunu LLC](https://avunu.net) for our own client work and published for
 anyone to use.
 
-## Modules
+<!-- odoo-nix:begin addons -->
 
-| Module                                                                    | What it does                                                                                                                                                            | Licence           |
-| ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [`shopfloor_mobile_base_auth_oauth`](shopfloor_mobile_base_auth_oauth.md) | Google and Apple sign-in for OCA Shopfloor mobile apps, in place of typing an API key by hand                                                                           | AGPL-3.0-or-later |
-| [`shopfloor_mobile_camera_scan`](shopfloor_mobile_camera_scan.md)         | Device-camera barcode scanning for the Shopfloor mobile app: a camera button in every scenario's search bar, delivered through the same code path as a hardware scanner | LGPL-3.0-or-later |
-| `shopfloor_mobile_base_theme_carbon`                                      | Gives Shopfloor mobile apps the company's brand colour from `web_theme_carbon`, so they match the Carbon-themed backend                                                 | AGPL-3.0-or-later |
+<!-- prettier-ignore-start -->
 
-Each module's README explains why it exists and how to set it up.
-`shopfloor_mobile_base_theme_carbon` has no README yet. It is a bridge between
-`shopfloor_mobile_base` and `web_theme_carbon`, which do not depend on each other, so
-install it explicitly where you use both. When a Shopfloor app page loads, it adds the
-company's Carbon palette (light or dark, by the same `color_scheme` cookie the backend
-uses) to the app info inlined in the page, and the app takes the palette's brand colour
-as the `primary` and `secondary` colours of its theme. Every other theme colour (error,
-success, warning, …) stays as `shopfloor_mobile_base` defines it.
+## Addons
+
+### [Shopfloor Mobile Base auth via Google/Apple sign-in](shopfloor_mobile_base_auth_oauth.md)
+
+`shopfloor_mobile_base_auth_oauth`
+
+Lets a technician sign into a Shopfloor mobile app (e.g. `shopfloor_repair_mobile`) with
+their own Google or Apple account instead of typing an `auth.api.key` by hand.
+Google/Apple's job is entirely a **login-time** alternative — once signed in, the app
+holds a real `auth.api.key` and every REST call after that carries it in the `API-KEY`
+header exactly as it would for an api_key-flavored app. See
+`shopfloor_mobile_base_auth_api_key`, which this module reuses directly rather than
+duplicating.
+
+### [Shopfloor Mobile Base theming via Carbon](shopfloor_mobile_base_theme_carbon.md)
+
+`shopfloor_mobile_base_theme_carbon`
+
+Matches a Shopfloor mobile app's brand color to the backend's Carbon theme
+(`web_theme_carbon`). It is a bridge between `shopfloor_mobile_base` and
+`web_theme_carbon`: neither depends on the other, so it lives in its own module.
+
+### [Shopfloor Mobile Camera Scanning](shopfloor_mobile_camera_scan.md)
+
+`shopfloor_mobile_camera_scan`
+
+Adds **device-camera barcode scanning** to the OCA **Shopfloor** mobile app, without
+replacing it. Every scenario's search bar (reception, single product transfer, cluster
+picking, checkout, …) gains a camera button. A camera scan is delivered through the
+**exact same code path** as a hardware wedge scanner, so no scenario needs to be
+modified.
+
+<!-- prettier-ignore-end -->
+
+<!-- odoo-nix:end addons -->
 
 ## Branches
 
