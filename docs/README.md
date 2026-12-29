@@ -53,11 +53,10 @@ modified.
 
 ## Branches
 
-`develop` is the default branch and the one pull requests go to. Its code targets Odoo
-18.0, the series named in `.odoo-series`. `18.0` follows `develop` automatically (a
-workflow fast-forwards it after every push) and is the branch to install or pin. When a
-newer Odoo series is maintained, it gets its own branch (`19.0`, …) and changes flow up
-to it from `develop`.
+`18.0` is the default branch and the one pull requests go to. Its code targets Odoo
+18.0, the series named in `.odoo-series`. `18.0-release` moves only when a release is
+made, and is the branch to install or pin. When a newer Odoo series is maintained, it
+gets its own pair of branches (`19.0` and `19.0-release`, …).
 
 ## Install
 
@@ -65,11 +64,11 @@ Requires Odoo 18.0 and a PostgreSQL database. Pick the module or modules you wan
 pulls in the modules it depends on (see below), and those must be on your `addons_path`
 first.
 
-With a plain Odoo checkout, clone this repository on its `18.0` branch and add it to the
-addons path:
+With a plain Odoo checkout, clone this repository on its `18.0-release` branch and add
+it to the addons path:
 
 ```sh
-git clone --branch 18.0 https://github.com/Avunu/shopfloor-app-addons.git
+git clone --branch 18.0-release https://github.com/Avunu/shopfloor-app-addons.git
 odoo-bin --addons-path=odoo/addons,/path/to/shopfloor-app-addons,<your other addons paths> \
   -d <database> -i <module> --stop-after-init
 ```
@@ -80,15 +79,15 @@ and the addons path is regenerated from the folders present (run `direnv reload`
 afterwards):
 
 ```sh
-odoo module add Avunu/shopfloor-app-addons 18.0
+odoo module add Avunu/shopfloor-app-addons 18.0-release
 ```
 
 ## Dependencies
 
 Each module's `__manifest__.py` is the source of truth. None of the modules lists an
 Odoo core module directly; they depend on the following. The OCA repositories listed are
-the 18.0 branches; clone the ones your chosen modules need, along with whatever those
-modules need in turn (their own manifests list it).
+the 18.0 branches (`18.0-release` for Avunu's); clone the ones your chosen modules need,
+along with whatever those modules need in turn (their own manifests list it).
 
 | Module                               | Needs from OCA or others                                                                                                                                                                                                                                                      | Python packages |
 | ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
